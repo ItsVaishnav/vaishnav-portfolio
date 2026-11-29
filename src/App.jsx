@@ -10,7 +10,6 @@ import Footer from "./components/Footer";
 import ResumeTimeline from "./components/ResumeTimeline";
 import CallToAction from "./components/CallToAction";
 import GitHubRepos from "./components/GitHubRepos";
-import CustomCursor from "./components/CustomCursor";
 import InteractiveBackground from "./components/InteractiveBackground";
 import { motion, useScroll, useSpring } from "framer-motion";
 
@@ -38,7 +37,6 @@ export default function App() {
       />
 
       <Navbar />
-      <CustomCursor />
       
       <main>
         <Hero />
