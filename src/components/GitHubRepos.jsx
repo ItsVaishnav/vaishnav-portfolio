@@ -1,18 +1,19 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { FaGithub, FaArrowLeft, FaArrowRight, FaStar, FaCodeBranch } from "react-icons/fa";
+import { FaGithub, FaStar, FaCodeBranch, FaChevronLeft, FaChevronRight } from "react-icons/fa";
+import { FiExternalLink } from "react-icons/fi";
 
 const ITEMS_PER_PAGE = 6;
 
-// Helper to get color for languages
 const getLanguageColor = (lang) => {
   const colors = {
     Java: "bg-red-500",
-    JavaScript: "bg-yellow-400",
+    JavaScript: "bg-amber-400",
+    TypeScript: "bg-blue-500",
     PHP: "bg-indigo-400",
     HTML: "bg-orange-500",
-    CSS: "bg-blue-500",
-    Python: "bg-blue-600",
+    CSS: "bg-blue-400",
+    Python: "bg-emerald-500",
   };
   return colors[lang] || "bg-slate-400";
 };
@@ -23,8 +24,7 @@ export default function GitHubRepos() {
   const [currentPage, setCurrentPage] = useState(1);
 
   useEffect(() => {
-    setLoading(true);
-    fetch("https://api.github.com/users/ItsVaishnav/repos")
+    fetch("https://api.github.com/users/ItsVaishnav/repos?per_page=100")
       .then((res) => res.json())
       .then((data) => {
         if (Array.isArray(data)) {
@@ -45,117 +45,112 @@ export default function GitHubRepos() {
   );
 
   return (
-    <section id="repos" className="py-24 bg-white dark:bg-[#050505] transition-colors duration-500">
+    <section id="repos" className="py-24 bg-white dark:bg-[#07090e] transition-colors duration-300">
       <div className="max-w-6xl mx-auto px-6">
         
         {/* Header */}
-        <div className="flex flex-col md:flex-row justify-between items-center mb-16 gap-6">
-          <div className="text-center md:text-left">
-            <motion.h2 
-              initial={{ opacity: 0, x: -20 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              className="text-4xl font-black text-slate-900 dark:text-white"
-            >
-              Open Source <span className="text-blue-600">Library</span>
-            </motion.h2>
-            <p className="text-slate-500 dark:text-slate-400 mt-2">Live synchronization with my GitHub profile</p>
+        <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-14 gap-6">
+          <div>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-semibold uppercase tracking-wider mb-3 border border-blue-200/80 dark:border-blue-900/60">
+              Open Source
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+              GitHub <span className="text-gradient">Activity & Repositories</span>
+            </h2>
+            <p className="text-slate-600 dark:text-slate-400 mt-2 text-base">
+              Synchronized in real-time with my active public repositories on GitHub.
+            </p>
           </div>
           
-          <div className="flex items-center gap-3 px-4 py-2 bg-slate-100 dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800">
-             <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse" />
-             <span className="text-xs font-bold text-slate-600 dark:text-slate-300 uppercase tracking-widest">
-               {repos.length} Repositories
-             </span>
+          <div className="flex items-center gap-2.5 px-3.5 py-1.5 bg-slate-50 dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-300">
+            <span className="w-2 h-2 bg-emerald-500 rounded-full animate-pulse" />
+            <span>{repos.length} Public Repositories</span>
           </div>
         </div>
 
-        {/* Repo Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 min-h-[400px]">
+        {/* Repos Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 min-h-[360px]">
           <AnimatePresence mode="wait">
             {loading ? (
-              // Simple Skeleton Loader
               [...Array(6)].map((_, i) => (
-                <div key={i} className="h-48 bg-slate-100 dark:bg-slate-900 animate-pulse rounded-[2rem]" />
+                <div key={i} className="h-44 bg-slate-100 dark:bg-slate-900/60 animate-pulse rounded-2xl border border-slate-200/60 dark:border-slate-800" />
               ))
             ) : (
               currentRepos.map((repo) => (
-                <motion.div
+                <motion.a
                   key={repo.id}
+                  href={repo.html_url}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   layout
-                  initial={{ opacity: 0, scale: 0.9 }}
+                  initial={{ opacity: 0, scale: 0.95 }}
                   animate={{ opacity: 1, scale: 1 }}
-                  exit={{ opacity: 0, scale: 0.9 }}
-                  whileHover={{ y: -8 }}
-                  className="group relative flex flex-col p-7 bg-slate-50 dark:bg-[#0a0a0a] border border-slate-200 dark:border-slate-800 rounded-[2rem] hover:border-blue-500/40 transition-all shadow-sm hover:shadow-xl hover:shadow-blue-500/5"
+                  exit={{ opacity: 0, scale: 0.95 }}
+                  className="group flex flex-col justify-between p-6 rounded-2xl bg-slate-50/70 dark:bg-slate-900/60 border border-slate-200/80 dark:border-slate-800/80 hover:border-blue-500/50 hover:bg-white dark:hover:bg-slate-900 hover:shadow-lg transition-all duration-200"
                 >
-                  <div className="flex justify-between items-start mb-4">
-                    <div className={`w-10 h-10 flex items-center justify-center rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-blue-600`}>
-                      <FaGithub size={20} />
+                  <div>
+                    <div className="flex justify-between items-start mb-3">
+                      <div className="p-2.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-200/80 dark:border-slate-700 text-slate-700 dark:text-slate-300 group-hover:text-blue-600 transition-colors">
+                        <FaGithub size={18} />
+                      </div>
+                      <div className="flex items-center gap-3 text-slate-500 dark:text-slate-400 text-xs font-medium">
+                        <span className="flex items-center gap-1">
+                          <FaStar size={11} className="text-amber-500" /> {repo.stargazers_count}
+                        </span>
+                        <span className="flex items-center gap-1">
+                          <FaCodeBranch size={11} /> {repo.forks_count}
+                        </span>
+                      </div>
                     </div>
-                    <div className="flex gap-3 text-slate-400 text-xs font-bold">
-                      <span className="flex items-center gap-1"><FaStar size={12}/> {repo.stargazers_count}</span>
-                      <span className="flex items-center gap-1"><FaCodeBranch size={12}/> {repo.forks_count}</span>
-                    </div>
+
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors flex items-center justify-between">
+                      <span className="truncate">{repo.name}</span>
+                      <FiExternalLink size={14} className="opacity-0 group-hover:opacity-100 transition-opacity ml-2 shrink-0" />
+                    </h3>
+
+                    <p className="mt-2 text-xs text-slate-600 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                      {repo.description || "Production code repository and engineering logic implementation."}
+                    </p>
                   </div>
 
-                  <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2 truncate group-hover:text-blue-600 transition-colors">
-                    {repo.name.replace(/-/g, ' ')}
-                  </h3>
-
-                  <p className="text-sm text-slate-500 dark:text-slate-400 line-clamp-2 mb-6 flex-1">
-                    {repo.description || "Experimental project focusing on clean architecture and performance."}
-                  </p>
-
-                  <div className="flex items-center justify-between pt-5 border-t border-slate-200 dark:border-slate-800">
+                  <div className="mt-5 pt-3 border-t border-slate-200/60 dark:border-slate-800/80 flex items-center justify-between text-xs text-slate-500">
                     <div className="flex items-center gap-2">
-                      <div className={`w-2 h-2 rounded-full ${getLanguageColor(repo.language)}`} />
-                      <span className="text-xs font-bold text-slate-600 dark:text-slate-400">{repo.language || "Engine"}</span>
+                      <span className={`w-2 h-2 rounded-full ${getLanguageColor(repo.language)}`} />
+                      <span className="font-semibold text-slate-700 dark:text-slate-300">{repo.language || "General"}</span>
                     </div>
-
-                    <a
-                      href={repo.html_url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-xs font-black uppercase tracking-widest text-blue-600 dark:text-blue-400 hover:underline"
-                    >
-                      Explore
-                    </a>
+                    <span className="text-[11px] text-slate-400">
+                      Updated {new Date(repo.updated_at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}
+                    </span>
                   </div>
-                </motion.div>
+                </motion.a>
               ))
             )}
           </AnimatePresence>
         </div>
 
-        {/* Professional Pagination */}
+        {/* Pagination Controls */}
         {totalPages > 1 && (
-          <div className="flex flex-col md:flex-row justify-center items-center gap-8 mt-20">
+          <div className="mt-12 flex justify-center items-center gap-4">
             <button
               onClick={() => setCurrentPage((p) => Math.max(p - 1, 1))}
               disabled={currentPage === 1}
-              className="group flex items-center gap-3 px-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-black rounded-full font-bold text-sm disabled:opacity-20 transition-all hover:gap-5"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
             >
-              <FaArrowLeft /> Previous
+              <FaChevronLeft size={10} />
+              <span>Previous</span>
             </button>
 
-            <div className="flex gap-2">
-               {[...Array(totalPages)].map((_, i) => (
-                 <button 
-                  key={i}
-                  onClick={() => setCurrentPage(i + 1)}
-                  className={`w-10 h-10 rounded-xl font-bold text-xs transition-all ${currentPage === i + 1 ? 'bg-blue-600 text-white shadow-lg shadow-blue-500/30' : 'bg-slate-100 dark:bg-slate-900 text-slate-400'}`}
-                 >
-                   {i + 1}
-                 </button>
-               ))}
-            </div>
+            <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
+              Page {currentPage} of {totalPages}
+            </span>
 
             <button
               onClick={() => setCurrentPage((p) => Math.min(p + 1, totalPages))}
               disabled={currentPage === totalPages}
-              className="group flex items-center gap-3 px-6 py-3 bg-slate-900 dark:bg-white text-white dark:text-black rounded-full font-bold text-sm disabled:opacity-20 transition-all hover:gap-5"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 disabled:opacity-40 disabled:cursor-not-allowed hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
             >
-              Next <FaArrowRight />
+              <span>Next</span>
+              <FaChevronRight size={10} />
             </button>
           </div>
         )}

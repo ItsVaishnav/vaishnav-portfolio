@@ -1,0 +1,651 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+2 0 obj
+<< /Type /Outlines /Count 0 >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [4 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 3 0 R
+/MediaBox [0 0 595.28 841.89]
+/Contents 5 0 R
+/Resources << /Font << /F1 6 0 R /F2 7 0 R /F3 8 0 R >> >>
+>>
+endobj
+5 0 obj
+<< /Length 13035 >>
+stream
+BT
+/F2 22.00 Tf
+0.080 0.120 0.220 rg
+1 0 0 1 36.00 805.89 Tm
+(VAISHNAV GHADGE) Tj
+ET
+BT
+/F2 10.50 Tf
+0.150 0.380 0.850 rg
+1 0 0 1 36.00 791.89 Tm
+(SOFTWARE ENGINEER) Tj
+ET
+BT
+/F1 8.70 Tf
+0.320 0.320 0.320 rg
+1 0 0 1 36.00 779.89 Tm
+(Pune, Maharashtra, India   |   +91 7218329602   |   vaishnavghadge99@gmail.com) Tj
+ET
+BT
+/F1 8.70 Tf
+0.150 0.380 0.850 rg
+1 0 0 1 36.00 768.89 Tm
+(LinkedIn: linkedin.com/in/vaishnav-ghadge   |   Portfolio: vaishnav-portfolio-tau.vercel.app) Tj
+ET
+0.150 0.380 0.850 RG 1.10 w 36.00 762.89 m 559.28 762.89 l S
+BT
+/F2 10.50 Tf
+0.080 0.180 0.380 rg
+1 0 0 1 36.00 747.39 Tm
+(PROFESSIONAL SUMMARY) Tj
+ET
+0.150 0.380 0.850 RG 0.90 w 36.00 743.89 m 559.28 743.89 l S
+BT
+/F1 8.50 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 36.00 734.39 Tm
+(Software Engineer with 1+ year of professional experience and 6 months of internship experience in) Tj
+ET
+BT
+/F1 8.50 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 36.00 723.19 Tm
+(designing, developing, and maintaining software applications. Strong foundation in Java, JavaScript,) Tj
+ET
+BT
+/F1 8.50 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 36.00 711.99 Tm
+(object-oriented programming, backend development, database management, and RESTful API development.) Tj
+ET
+BT
+/F1 8.50 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 36.00 700.79 Tm
+(Experienced in building backend services, implementing application security, integrating databases, and) Tj
+ET
+BT
+/F1 8.50 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 36.00 689.59 Tm
+(developing scalable web and mobile solutions using modern software development technologies.) Tj
+ET
+BT
+/F2 10.50 Tf
+0.080 0.180 0.380 rg
+1 0 0 1 36.00 666.89 Tm
+(TECHNICAL SKILLS) Tj
+ET
+0.150 0.380 0.850 RG 0.90 w 36.00 663.39 m 559.28 663.39 l S
+0.150 0.380 0.850 rg
+40.55 656.59 m
+40.55 657.39 41.20 658.04 42.00 658.04 c
+42.80 658.04 43.45 657.39 43.45 656.59 c
+43.45 655.79 42.80 655.14 42.00 655.14 c
+41.20 655.14 40.55 655.79 40.55 656.59 c
+f
+BT
+/F2 8.40 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 653.89 Tm
+(Frontend:) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 90.31 653.89 Tm
+( React.js, React Native, Vite, JavaScript, HTML5, CSS3, Bootstrap, Tailwind CSS) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 645.39 m
+40.55 646.19 41.20 646.84 42.00 646.84 c
+42.80 646.84 43.45 646.19 43.45 645.39 c
+43.45 644.59 42.80 643.94 42.00 643.94 c
+41.20 643.94 40.55 644.59 40.55 645.39 c
+f
+BT
+/F2 8.40 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 642.69 Tm
+(Backend:) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 85.94 642.69 Tm
+( Java, Spring Boot, Node.js, Express.js, JSP, RESTful APIs) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 634.19 m
+40.55 634.99 41.20 635.64 42.00 635.64 c
+42.80 635.64 43.45 634.99 43.45 634.19 c
+43.45 633.39 42.80 632.74 42.00 632.74 c
+41.20 632.74 40.55 633.39 40.55 634.19 c
+f
+BT
+/F2 8.40 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 631.49 Tm
+(Databases:) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 94.68 631.49 Tm
+( PostgreSQL, MongoDB, MySQL, Oracle SQL) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 622.99 m
+40.55 623.79 41.20 624.44 42.00 624.44 c
+42.80 624.44 43.45 623.79 43.45 622.99 c
+43.45 622.19 42.80 621.54 42.00 621.54 c
+41.20 621.54 40.55 622.19 40.55 622.99 c
+f
+BT
+/F2 8.40 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 620.29 Tm
+(Languages:) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 94.68 620.29 Tm
+( Java, JavaScript, Python, C, C++) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 611.79 m
+40.55 612.59 41.20 613.24 42.00 613.24 c
+42.80 613.24 43.45 612.59 43.45 611.79 c
+43.45 610.99 42.80 610.34 42.00 610.34 c
+41.20 610.34 40.55 610.99 40.55 611.79 c
+f
+BT
+/F2 8.40 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 609.09 Tm
+(Tools & Platforms:) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 129.62 609.09 Tm
+( Git, GitHub, Postman, Maven, npm) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 600.59 m
+40.55 601.39 41.20 602.04 42.00 602.04 c
+42.80 602.04 43.45 601.39 43.45 600.59 c
+43.45 599.79 42.80 599.14 42.00 599.14 c
+41.20 599.14 40.55 599.79 40.55 600.59 c
+f
+BT
+/F2 8.40 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 597.89 Tm
+(Core Competencies:) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 129.62 597.89 Tm
+( Full Stack Development, API Integration, Database Design, Authentication, RBAC,) Tj
+ET
+BT
+/F1 8.40 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 586.69 Tm
+(Responsive UI) Tj
+ET
+BT
+/F2 10.50 Tf
+0.080 0.180 0.380 rg
+1 0 0 1 36.00 563.99 Tm
+(PROFESSIONAL EXPERIENCE) Tj
+ET
+0.150 0.380 0.850 RG 0.90 w 36.00 560.49 m 559.28 560.49 l S
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 550.99 Tm
+(Software Developer) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 137.60 550.99 Tm
+(|   Krutikalpa Solutions \(Formerly SPW Healthcare\)) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 393.68 550.99 Tm
+(Pune, India   |   Nov 2025 - Present) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 542.19 m
+40.55 542.99 41.20 543.64 42.00 543.64 c
+42.80 543.64 43.45 542.99 43.45 542.19 c
+43.45 541.39 42.80 540.74 42.00 540.74 c
+41.20 540.74 40.55 541.39 40.55 542.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 539.49 Tm
+(Develop and maintain full-stack web and mobile applications using React.js, React Native, Java,) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 528.49 Tm
+(Spring Boot, Node.js, and Express.js.) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 520.19 m
+40.55 520.99 41.20 521.64 42.00 521.64 c
+42.80 521.64 43.45 520.99 43.45 520.19 c
+43.45 519.39 42.80 518.74 42.00 518.74 c
+41.20 518.74 40.55 519.39 40.55 520.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 517.49 Tm
+(Design and integrate RESTful APIs, backend services, and database operations using PostgreSQL and) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 506.49 Tm
+(other relational databases.) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 498.19 m
+40.55 498.99 41.20 499.64 42.00 499.64 c
+42.80 499.64 43.45 498.99 43.45 498.19 c
+43.45 497.39 42.80 496.74 42.00 496.74 c
+41.20 496.74 40.55 497.39 40.55 498.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 495.49 Tm
+(Develop responsive user interfaces and implement multi-role application workflows to optimize) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 484.49 Tm
+(business processes.) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 476.19 m
+40.55 476.99 41.20 477.64 42.00 477.64 c
+42.80 477.64 43.45 476.99 43.45 476.19 c
+43.45 475.39 42.80 474.74 42.00 474.74 c
+41.20 474.74 40.55 475.39 40.55 476.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 473.49 Tm
+(Implement secure authentication, authorization, role-based access control \(RBAC\), and protected API) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 462.49 Tm
+(workflows.) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 454.19 m
+40.55 454.99 41.20 455.64 42.00 455.64 c
+42.80 455.64 43.45 454.99 43.45 454.19 c
+43.45 453.39 42.80 452.74 42.00 452.74 c
+41.20 452.74 40.55 453.39 40.55 454.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 451.49 Tm
+(Collaborate with cross-functional development teams on debugging, testing, integration, and) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 440.49 Tm
+(continuous deployment.) Tj
+ET
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 426.49 Tm
+(Software Development Intern) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 184.40 426.49 Tm
+(|   Velopace Tech) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 389.08 426.49 Tm
+(Pune, India   |   May 2025 - Nov 2025) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 417.69 m
+40.55 418.49 41.20 419.14 42.00 419.14 c
+42.80 419.14 43.45 418.49 43.45 417.69 c
+43.45 416.89 42.80 416.24 42.00 416.24 c
+41.20 416.24 40.55 416.89 40.55 417.69 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 414.99 Tm
+(Contributed to 'Delta School ERP' platform development using the MERN stack \(MongoDB, Express.js,) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 403.99 Tm
+(React.js, and Node.js\).) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 395.69 m
+40.55 396.49 41.20 397.14 42.00 397.14 c
+42.80 397.14 43.45 396.49 43.45 395.69 c
+43.45 394.89 42.80 394.24 42.00 394.24 c
+41.20 394.24 40.55 394.89 40.55 395.69 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 392.99 Tm
+(Developed reusable React components, backend controllers, and database query integrations.) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 384.69 m
+40.55 385.49 41.20 386.14 42.00 386.14 c
+42.80 386.14 43.45 385.49 43.45 384.69 c
+43.45 383.89 42.80 383.24 42.00 383.24 c
+41.20 383.24 40.55 383.89 40.55 384.69 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 381.99 Tm
+(Worked on user authorization, role-based access control \(RBAC\), and application feature workflows.) Tj
+ET
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 367.99 Tm
+(Freelance Full Stack Developer) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 200.00 367.99 Tm
+(|   Independent Client Projects) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 412.08 367.99 Tm
+(Pune, India   |   2024 - Present) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 359.19 m
+40.55 359.99 41.20 360.64 42.00 360.64 c
+42.80 360.64 43.45 359.99 43.45 359.19 c
+43.45 358.39 42.80 357.74 42.00 357.74 c
+41.20 357.74 40.55 358.39 40.55 359.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 356.49 Tm
+(Developed customized software solutions covering end-to-end frontend, backend, database integration,) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 345.49 Tm
+(testing, and deployment.) Tj
+ET
+BT
+/F2 10.50 Tf
+0.080 0.180 0.380 rg
+1 0 0 1 36.00 319.99 Tm
+(KEY PROJECTS) Tj
+ET
+0.150 0.380 0.850 RG 0.90 w 36.00 316.49 m 559.28 316.49 l S
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 306.99 Tm
+(CampusOS) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 85.60 306.99 Tm
+(|   AI-Integrated Campus ERP Platform) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 421.28 306.99 Tm
+(React, Spring Boot, PostgreSQL) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 298.19 m
+40.55 298.99 41.20 299.64 42.00 299.64 c
+42.80 299.64 43.45 298.99 43.45 298.19 c
+43.45 297.39 42.80 296.74 42.00 296.74 c
+41.20 296.74 40.55 297.39 40.55 298.19 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 295.49 Tm
+(Enterprise ERP platform automating academic and administrative operations with AI-assisted question) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 284.49 Tm
+(paper generation and RBAC.) Tj
+ET
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 271.49 Tm
+(Mejwani) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 80.40 271.49 Tm
+(|   Food Business Management Platform) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 412.08 271.49 Tm
+(React, Node.js, Express, MongoDB) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 262.69 m
+40.55 263.49 41.20 264.14 42.00 264.14 c
+42.80 264.14 43.45 263.49 43.45 262.69 c
+43.45 261.89 42.80 261.24 42.00 261.24 c
+41.20 261.24 40.55 261.89 40.55 262.69 c
+f
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 259.99 Tm
+(Digital management platform for food operations, covering menu catalogs, customer order tracking, and) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 248.99 Tm
+(transaction workflows.) Tj
+ET
+BT
+/F2 10.50 Tf
+0.080 0.180 0.380 rg
+1 0 0 1 36.00 223.49 Tm
+(EDUCATION) Tj
+ET
+0.150 0.380 0.850 RG 0.90 w 36.00 219.99 m 559.28 219.99 l S
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 210.49 Tm
+(Master of Computer Applications \(MCA\)) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 236.40 210.49 Tm
+(|   Savitribai Phule Pune University \(Zeal Education Society\)) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 430.48 210.49 Tm
+(CGPA: 8.50   |   2024 - 2026) Tj
+ET
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 198.99 Tm
+(Bachelor of Computer Applications \(BCA\)) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 246.80 198.99 Tm
+(|   Shivaji University) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 384.48 198.99 Tm
+(82.36% \(Distinction\)   |   2021 - 2024) Tj
+ET
+BT
+/F2 9.30 Tf
+0.080 0.150 0.300 rg
+1 0 0 1 36.00 187.49 Tm
+(Higher Secondary Certificate \(HSC - 12th\)) Tj
+ET
+BT
+/F3 9.00 Tf
+0.220 0.350 0.550 rg
+1 0 0 1 257.20 187.49 Tm
+(|   Maharashtra State Board) Tj
+ET
+BT
+/F2 8.60 Tf
+0.280 0.280 0.280 rg
+1 0 0 1 448.88 187.49 Tm
+(90.50%   |   2019 - 2021) Tj
+ET
+BT
+/F2 10.50 Tf
+0.080 0.180 0.380 rg
+1 0 0 1 36.00 161.49 Tm
+(AWARDS & ACHIEVEMENTS) Tj
+ET
+0.150 0.380 0.850 RG 0.90 w 36.00 157.99 m 559.28 157.99 l S
+0.150 0.380 0.850 rg
+40.55 151.19 m
+40.55 151.99 41.20 152.64 42.00 152.64 c
+42.80 152.64 43.45 151.99 43.45 151.19 c
+43.45 150.39 42.80 149.74 42.00 149.74 c
+41.20 149.74 40.55 150.39 40.55 151.19 c
+f
+BT
+/F2 8.30 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 148.49 Tm
+(1st Prize: Coding Competition) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 176.16 148.49 Tm
+( BDC College, Patan \(2024\) and DG College, Satara \(2023\).) Tj
+ET
+0.150 0.380 0.850 rg
+40.55 140.19 m
+40.55 140.99 41.20 141.64 42.00 141.64 c
+42.80 141.64 43.45 140.99 43.45 140.19 c
+43.45 139.39 42.80 138.74 42.00 138.74 c
+41.20 138.74 40.55 139.39 40.55 140.19 c
+f
+BT
+/F2 8.30 Tf
+0.080 0.120 0.200 rg
+1 0 0 1 51.00 137.49 Tm
+(Runner-up: Technical Competitions) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 193.43 137.49 Tm
+( KBP College, YC College, and Yashodha Technical Campus \(2023 -) Tj
+ET
+BT
+/F1 8.30 Tf
+0.180 0.180 0.180 rg
+1 0 0 1 51.00 126.49 Tm
+(2024\).) Tj
+ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000110 00000 n 
+0000000167 00000 n 
+0000000319 00000 n 
+0000013407 00000 n 
+0000013504 00000 n 
+0000013606 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+13711
+%%EOF

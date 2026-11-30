@@ -1,201 +1,187 @@
 import { motion } from "framer-motion";
-import { FiTarget, FiSmartphone, FiDatabase, FiZap, FiAward } from "react-icons/fi";
+import { FiSmartphone, FiDatabase, FiZap, FiAward, FiTarget, FiCpu, FiCheckSquare, FiBriefcase } from "react-icons/fi";
+import { FaGraduationCap, FaBriefcase, FaTrophy } from "react-icons/fa";
 import profile from "../assets/profile.jpg";
 
 export default function About() {
   const stats = [
-    { label: "Android & Java Projects", value: "15+", icon: <FiSmartphone /> },
-    { label: "Backend DBs Built", value: "08+", icon: <FiDatabase /> },
-    { label: "Core Tech Stack", value: "10+", icon: <FiZap /> },
-    { label: "Years in Dev", value: "1+", icon: <FiAward /> },
+    { label: "Professional Exp.", value: "1+ Yr", detail: "Software Developer", icon: <FiBriefcase /> },
+    { label: "Internship Exp.", value: "6 Mos", detail: "Velopace Tech (MERN)", icon: <FiSmartphone /> },
+    { label: "Core Tech Stack", value: "12+", detail: "Java, Spring, React, SQL", icon: <FiZap /> },
+    { label: "Awards & Honors", value: "05+", detail: "1st Prize Coding Competitions", icon: <FiAward /> },
   ];
 
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.15,
-      },
+  const pillars = [
+    {
+      icon: <FiTarget size={24} className="text-blue-600 dark:text-blue-400" />,
+      title: "Full-Stack System Engineering",
+      desc: "Architecting end-to-end applications from responsive React.js and React Native user interfaces down to secure, high-throughput Spring Boot and Node.js backend microservices."
     },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 20 },
-    visible: { opacity: 1, y: 0 },
-  };
+    {
+      icon: <FiCpu size={24} className="text-indigo-600 dark:text-indigo-400" />,
+      title: "Data Modeling & Security",
+      desc: "Designing resilient relational and document schemas across PostgreSQL, MySQL, and MongoDB with strict role-based access control (RBAC), JWT authentication, and optimized query pipelines."
+    },
+    {
+      icon: <FiCheckSquare size={24} className="text-emerald-600 dark:text-emerald-400" />,
+      title: "Competitive Problem Solving",
+      desc: "Proven competitive programming proficiency—securing 1st Prize at university-level coding competitions (BDC Patan 2024, DG Satara 2023) and multiple technical runner-up awards."
+    }
+  ];
 
   return (
-    <section
-      id="about"
-      className="relative py-28 bg-slate-50 dark:bg-[#0a0a0a] overflow-hidden transition-colors duration-500"
-    >
-      {/* Background Decoration - Enhanced Blurs */}
-      <div className="absolute top-0 right-0 w-[400px] h-[400px] bg-blue-500/5 blur-[120px] pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-cyan-400/5 blur-[120px] pointer-events-none" />
+    <section id="about" className="py-24 bg-slate-50/70 dark:bg-[#07090e] transition-colors duration-300 relative overflow-hidden">
+
+      {/* Decorative backdrop glow */}
+      <div className="absolute top-1/2 left-0 w-80 h-80 bg-blue-500/5 dark:bg-blue-600/10 rounded-full blur-3xl pointer-events-none" />
 
       <div className="max-w-6xl mx-auto px-6 relative z-10">
+
         {/* Section Header */}
-        <div className="text-center mb-20">
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white"
-          >
-            Behind the <span className="text-blue-500">Code</span>
-          </motion.h2>
-          <motion.div
-            initial={{ width: 0 }}
-            whileInView={{ width: "100px" }}
-            viewport={{ once: true }}
-            className="h-1.5 bg-gradient-to-r from-blue-500 to-cyan-400 mx-auto mt-4 rounded-full"
-          />
+        <div className="mb-16">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-semibold uppercase tracking-wider mb-3 border border-blue-200/80 dark:border-blue-900/60">
+            About Vaishnav
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Engineering Precision, <span className="text-gradient">Real-World Impact</span>
+          </h2>
+          <p className="text-slate-600 dark:text-slate-400 mt-2 max-w-2xl text-base">
+            Software developer specialized in enterprise Java microservices, modern JavaScript frameworks, and full-stack application development.
+          </p>
         </div>
 
-        {/* Top Layout: Image + Content */}
-        <div className="grid md:grid-cols-12 gap-16 items-center">
-          {/* Profile Side - Refined Full Color Design */}
-          <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.5 }}
-            className="md:col-span-5 relative group"
-          >
-            <div className="relative w-full max-w-[320px] mx-auto aspect-square">
-              {/* 1. Stacked Background Offset Borders (Enhanced) */}
-              <div className="absolute inset-0 border-2 border-blue-500 rounded-3xl translate-x-3 translate-y-3 group-hover:translate-x-1 group-hover:translate-y-1 transition-transform duration-500 opacity-80" />
-              <div className="absolute inset-0 border-2 border-cyan-400 rounded-3xl translate-x-6 translate-y-6 group-hover:translate-x-2 group-hover:translate-y-2 transition-transform duration-500 delay-75 opacity-60" />
+        {/* Top Grid: Profile Card & Biography */}
+        <div className="grid lg:grid-cols-12 gap-12 items-center">
 
-              {/* 2. The Image Container (Color fixed) */}
-              <div className="relative h-full w-full overflow-hidden rounded-3xl bg-slate-200 dark:bg-slate-800 border-4 border-white dark:border-slate-700 z-10 shadow-lg">
-                <motion.img
-                  whileHover={{ scale: 1.05 }}
-                  transition={{ duration: 0.6, ease: [0.45, 0, 0.55, 1] }}
+          {/* Profile Card */}
+          <div className="lg:col-span-5">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="relative p-4 rounded-3xl bg-white dark:bg-slate-900/90 border border-slate-200/80 dark:border-slate-800 shadow-xl"
+            >
+              <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-slate-100 dark:bg-slate-800">
+                <img
                   src={profile}
                   alt="Vaishnav Ghadge"
-                  // REMOVED: grayscale grayscale-0 transitions
-                  className="h-full w-full object-cover transition-all duration-700"
+                  className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-500"
                 />
 
-                {/* 3. Refined Location Label */}
-                <div className="absolute bottom-3 left-3 right-3 py-2 bg-slate-900/60 dark:bg-black/40 backdrop-blur-md border border-white/10 rounded-xl text-center z-20 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                  <p className="text-white text-xs font-bold tracking-[0.25em] uppercase">
-                    Pune, MH • INDIA
-                  </p>
+                {/* Overlay Badge */}
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-slate-900/80 backdrop-blur-md border border-white/10 text-white flex items-center justify-between">
+                  <div>
+                    <div className="text-xs font-bold leading-tight">Vaishnav Ghadge</div>
+                    <div className="text-[10px] text-slate-300 leading-tight">Full Stack Developer</div>
+                  </div>
+                  <div className="flex items-center gap-1.5 text-[11px] text-emerald-400 font-medium">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse" />
+                    <span>Pune, IN</span>
+                  </div>
                 </div>
               </div>
 
-              {/* 4. Brand Specific Corner Brackets */}
-              <div className="absolute -top-3 -left-3 w-10 h-10 border-t-4 border-l-4 border-blue-500 z-20 rounded-tl-lg" />
-              <div className="absolute -bottom-3 -right-3 w-10 h-10 border-b-4 border-r-4 border-cyan-400 z-20 rounded-br-lg" />
+              {/* Quick Tags under Photo */}
+              <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs text-slate-600 dark:text-slate-400 px-1">
+                <span className="flex items-center gap-1.5">
+                  <FaGraduationCap className="text-blue-600 dark:text-blue-400" /> MCA (CGPA: 8.50)
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <FaBriefcase className="text-indigo-600 dark:text-indigo-400" /> Krutikalpa Solutions
+                </span>
+              </div>
+            </motion.div>
+          </div>
+
+          {/* Biography Content */}
+          <div className="lg:col-span-7 space-y-6">
+            <div className="space-y-4 text-slate-700 dark:text-slate-300 text-base leading-relaxed">
+              <p>
+                I am a <strong className="text-slate-900 dark:text-white font-semibold">Full Stack Developer & Software Engineer</strong> based in Pune, India. With <strong className="text-blue-600 dark:text-blue-400 font-semibold">1+ year of professional experience</strong> and <strong className="text-blue-600 dark:text-blue-400 font-semibold">6 months of internship experience</strong>, I specialize in designing, developing, and maintaining high-performance software applications.
+              </p>
+
+              <p>
+                Currently at <strong className="text-slate-900 dark:text-white font-semibold">Krutikalpa Solutions</strong> (formerly SPW Healthcare Innovations), I engineer full-stack web and mobile applications utilizing <strong className="text-slate-900 dark:text-white font-semibold">React.js, React Native, Java, Spring Boot, Node.js, and Express.js</strong>. My work involves designing secure RESTful APIs, managing PostgreSQL database operations, and implementing multi-role workflows with role-based access control (RBAC).
+              </p>
+
+              <p>
+                Previously, as a <strong className="text-slate-900 dark:text-white font-semibold">Software Development Intern at Velopace Tech</strong>, I contributed to the Delta School ERP platform using the MERN stack (MongoDB, Express.js, React.js, Node.js), creating modular UI components and core authorization logic.
+              </p>
+
+              <p>
+                I am pursuing my <strong className="text-slate-900 dark:text-white font-semibold">Master of Computer Applications (MCA)</strong> at Savitribai Phule Pune University (Zeal Education Society, CGPA 8.50), backed by a Bachelor of Computer Applications (BCA, 82.36%) from Shivaji University.
+              </p>
             </div>
-          </motion.div>
 
-          {/* Text Side - Enhanced Typography & Icons */}
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.3 }}
-            variants={containerVariants}
-            className="md:col-span-7 space-y-7"
-          >
-            <motion.h3 variants={itemVariants} className="text-3xl font-extrabold text-slate-900 dark:text-white leading-snug">
-              Rooted in Agriculture, <br />
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-cyan-400">Driven by Innovation.</span>
-            </motion.h3>
-
-            <motion.p variants={itemVariants} className="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
-              Coming from a{" "}
-              <span className="font-semibold text-slate-800 dark:text-slate-100">
-                farming background
-              </span>
-              , I’ve seen firsthand how the right tools can change lives. My
-              mission is to bridge the gap between complex technology and
-              real-world utility. This passion led me to co-found{" "}
-              <span className="text-blue-500 font-bold">SARVO Tech</span>.
-            </motion.p>
-
-            <motion.p variants={itemVariants} className="text-slate-600 dark:text-slate-400 text-lg leading-relaxed">
-              As the{" "}
-              <span className="text-blue-500 font-semibold">
-                CEO & Co-Founder
-              </span>
-              , I lead the development of ambitious projects like **CampusOS**,
-              while simultaneously pursuing my MCA in Pune. I specialize in 
-            </motion.p>
-          </motion.div>
+            {/* Core Competencies Checklist */}
+            <div className="pt-2 grid sm:grid-cols-2 gap-3 text-sm font-medium text-slate-800 dark:text-slate-200">
+              <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <span className="w-1.5 h-1.5 rounded-full bg-blue-600 dark:bg-blue-400" />
+                <span>Spring Boot & Node.js REST APIs</span>
+              </div>
+              <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <span className="w-1.5 h-1.5 rounded-full bg-indigo-600 dark:bg-indigo-400" />
+                <span>React.js & React Native Mobile Apps</span>
+              </div>
+              <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <span className="w-1.5 h-1.5 rounded-full bg-cyan-600 dark:cyan-400" />
+                <span>PostgreSQL, MongoDB & MySQL</span>
+              </div>
+              <div className="flex items-center gap-2 p-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 dark:bg-emerald-400" />
+                <span>Authentication, RBAC & Security</span>
+              </div>
+            </div>
+          </div>
         </div>
 
-        {/* Quick Stats Grid - Glassmorphism Style */}
-        <motion.div variants={itemVariants} className="grid grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+        {/* Key Metrics / Stats Grid */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 mt-16">
           {stats.map((stat, i) => (
             <motion.div
               key={i}
-              whileHover={{ y: -10, backgroundColor: "rgba(59, 130, 246, 0.05)" }}
-              className="p-8 rounded-[2.5rem] bg-white/5 dark:bg-white/[0.02] backdrop-blur-3xl border border-white/10 dark:border-white/[0.05] shadow-xl transition-all group/stat"
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: i * 0.1 }}
+              className="p-6 rounded-2xl bg-white dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:border-blue-500/40 hover:-translate-y-1 transition-all duration-300"
             >
-              <div className="flex flex-col items-center text-center gap-4">
-                <span className="p-4 rounded-2xl bg-blue-500/10 text-blue-500 text-3xl group-hover/stat:scale-110 transition-transform">{stat.icon}</span>
-                <div>
-                  <h4 className="text-4xl font-black text-slate-900 dark:text-white tracking-tighter">
-                    {stat.value}
-                  </h4>
-                  <p className="text-[10px] text-slate-500 dark:text-slate-500 uppercase font-black tracking-[0.2em] mt-2">
-                    {stat.label}
-                  </p>
-                </div>
+              <div className="p-3 w-fit rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xl mb-4">
+                {stat.icon}
+              </div>
+              <div className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+                {stat.value}
+              </div>
+              <div className="text-xs font-bold uppercase tracking-wider text-slate-800 dark:text-slate-200 mt-1">
+                {stat.label}
+              </div>
+              <div className="text-[11px] text-slate-500 dark:text-slate-400 mt-1">
+                {stat.detail}
               </div>
             </motion.div>
           ))}
-        </motion.div>
+        </div>
 
-        {/* "Why Me" Bento Grid - Re-styled for consistency */}
-        <div className="mt-32 grid md:grid-cols-3 gap-8">
-          <Card
-            emoji="🌱"
-            title="Problem Thinker"
-            desc="I don't just write code; I design scalable solutions by deep-diving into the 'Why' behind every architecture."
-          />
-          <Card
-            emoji="⚙️"
-            title="Engineering Excellence"
-            desc="Deep expertise in Java Full-Stack and Android Ecosystems, ensuring apps are fast, secure, and production-ready."
-            active
-          />
-          <Card
-            emoji="🚀"
-            title="Visionary Leader"
-            desc="As a Founder, I combine technical mastery with strategic product vision to build the future of EdTech."
-          />
+        {/* Strategic Pillars */}
+        <div className="grid md:grid-cols-3 gap-6 mt-12">
+          {pillars.map((pillar, i) => (
+            <div
+              key={i}
+              className="p-7 rounded-2xl bg-white dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:border-blue-500/30 transition-all duration-300"
+            >
+              <div className="p-3 w-fit rounded-xl bg-slate-100 dark:bg-slate-800 mb-5">
+                {pillar.icon}
+              </div>
+              <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-2.5">
+                {pillar.title}
+              </h3>
+              <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                {pillar.desc}
+              </p>
+            </div>
+          ))}
         </div>
       </div>
     </section>
-  );
-}
-
-// Reusable Helper Component for the bottom grid - Refined Styles
-function Card({ emoji, title, desc, active = false }) {
-  return (
-    <motion.div
-      whileHover={{ y: -8 }}
-      className={`p-9 rounded-3xl border-2 transition-all duration-300 shadow-lg ${
-        active
-          ? "bg-gradient-to-br from-blue-600 to-blue-700 border-blue-500 text-white shadow-blue-500/30"
-          : "bg-white/70 dark:bg-slate-900/40 border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white backdrop-blur-sm"
-      }`}
-    >
-      <div className={`text-5xl mb-6 p-2 inline-block rounded-2xl ${active ? "bg-white/10" : "bg-slate-100 dark:bg-slate-800"}`}>{emoji}</div>
-      <h4 className={`text-2xl font-extrabold mb-3 ${active ? "text-white" : ""}`}>
-        {title}
-      </h4>
-      <p
-        className={
-          active ? "text-blue-50" : "text-slate-600 dark:text-slate-400 text-lg leading-relaxed"
-        }
-      >
-        {desc}
-      </p>
-    </motion.div>
   );
 }

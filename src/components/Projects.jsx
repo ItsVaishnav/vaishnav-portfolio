@@ -1,43 +1,56 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { FaGithub, FaExternalLinkAlt, FaCodeBranch } from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { FiFolder, FiLayers, FiCpu } from "react-icons/fi";
 
 const featured = [
   {
     key: "campusos",
     title: "CampusOS",
-    subtitle: "SARVO Tech Flagship",
-    description: "A comprehensive digital operating system for educational institutions, integrating administration, learning management, and student services into one seamless platform.",
-    tech: ["Spring Boot", "React", "React Native", "PostgreSQL"],
-    role: "CEO & Lead Architect",
-    color: "from-blue-600 to-indigo-600"
+    subtitle: "AI-Integrated Campus ERP Platform",
+    category: "Enterprise ERP Platform",
+    description: "An AI-integrated enterprise ERP platform designed to streamline academic and administrative management. Features automated question paper generation with AI assistance, comprehensive student lifecycle tracking, and strict role-based access control (RBAC).",
+    tech: ["Spring Boot", "React.js", "React Native", "PostgreSQL", "REST APIs", "AI Integration"],
+    role: "Full Stack Developer",
+    githubUrl: "https://github.com/ItsVaishnav/CampusOS",
+    liveUrl: null,
+    status: "Active Production"
+  },
+  {
+    key: "mejwani",
+    title: "Mejwani",
+    subtitle: "Food Business Management Platform",
+    category: "Full-Stack Web Platform",
+    description: "A comprehensive digital management solution engineered for food business operations. Covers menu customization, customer order tracking, real-time transaction processing workflows, and responsive analytical dashboards.",
+    tech: ["React.js", "Node.js", "Express.js", "MongoDB", "RESTful APIs", "Tailwind CSS"],
+    role: "Full Stack Developer",
+    githubUrl: "https://github.com/ItsVaishnav",
+    liveUrl: null,
+    status: "Completed"
   },
   {
     key: "time",
     title: "Time Table Scheduler",
-    subtitle: "Logic-Driven Scheduling",
-    description: "An automated scheduling engine that eliminates faculty overlaps using custom collision-detection algorithms.",
-    tech: ["JSP", "Oracle", "Bootstrap", "JS"],
-    role: "Lead Architect",
-    color: "from-blue-500 to-cyan-500"
+    subtitle: "Algorithmic Collision Detection Engine",
+    category: "Academic Automation",
+    description: "An automated academic scheduling system engineered to eliminate faculty and classroom conflicts using custom collision-detection algorithms. Automatically optimizes timetable generation and prevents schedule overlaps.",
+    tech: ["Java", "JSP", "Oracle SQL", "Bootstrap", "Algorithms"],
+    role: "Lead Developer",
+    githubUrl: "https://github.com/ItsVaishnav/Time-Table-Scheduler",
+    liveUrl: null,
+    status: "Completed"
   },
   {
-    key: "homies",
-    title: "Homies Rental",
-    subtitle: "Real Estate Ecosystem",
-    description: "A peer-to-peer rental marketplace designed to remove middle-men and streamline tenant-owner contracts.",
-    tech: ["PHP", "MySQL", "Tailwind", "JS"],
-    role: "Full Stack",
-    color: "from-emerald-500 to-teal-500"
-  },
-  {
-    key: "idiscuss",
-    title: "iDiscuss Forum",
-    subtitle: "Knowledge Sharing",
-    description: "A high-performance technical Q&A platform featuring threaded discussions and category-based sorting.",
-    tech: ["PHP", "MySQL", "AJAX", "CSS"],
-    role: "Backend Dev",
-    color: "from-purple-500 to-pink-500"
+    key: "delta",
+    title: "Delta School ERP",
+    subtitle: "Modular Institutional Management Ecosystem",
+    category: "MERN Stack Platform",
+    description: "A comprehensive institutional ERP engineered to manage school admissions, attendance, fee registers, and gradebooks. Features reusable React components, Express API services, and granular role authorization.",
+    tech: ["MongoDB", "Express.js", "React.js", "Node.js", "RBAC", "Tailwind CSS"],
+    role: "Full Stack Developer",
+    githubUrl: "https://github.com/ItsVaishnav",
+    liveUrl: null,
+    status: "Completed"
   },
 ];
 
@@ -48,132 +61,110 @@ export default function Projects() {
     fetch("https://api.github.com/users/ItsVaishnav/repos")
       .then((res) => res.json())
       .then((data) => {
-        const filtered = Array.isArray(data) 
-          ? data.filter((r) => !r.fork).sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at))
-          : [];
-        setRepos(filtered);
+        if (Array.isArray(data)) {
+          setRepos(data);
+        }
       })
       .catch(() => setRepos([]));
   }, []);
 
-  const findRepo = (key) => repos.find((r) => r.name.toLowerCase().includes(key));
+  const getRepoData = (key) => {
+    return repos.find((r) => r.name.toLowerCase().includes(key.toLowerCase()));
+  };
 
   return (
-    <section id="projects" className="py-24 bg-white dark:bg-[#050505] transition-colors duration-500 overflow-hidden">
+    <section id="projects" className="py-24 bg-slate-50/70 dark:bg-[#07090e] transition-colors duration-300">
       <div className="max-w-6xl mx-auto px-6">
         
-        {/* Header */}
-        <div className="text-center mb-20">
-          <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-black text-slate-900 dark:text-white"
-          >
-            Featured <span className="text-blue-600">Work</span>
-          </motion.h2>
-          <div className="h-1.5 w-12 bg-blue-600 mx-auto mt-4 rounded-full" />
+        {/* Section Header */}
+        <div className="mb-16">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-semibold uppercase tracking-wider mb-3 border border-blue-200/80 dark:border-blue-900/60">
+            Selected Work
+          </div>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
+            Key <span className="text-gradient">Projects</span>
+          </h2>
+          <p className="text-slate-600 dark:text-slate-400 mt-2 max-w-2xl text-base">
+            Enterprise platforms, business ERPs, and full-stack solutions built to solve real operational bottlenecks.
+          </p>
         </div>
 
         {/* Project Grid */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+        <div className="grid md:grid-cols-2 gap-8">
           {featured.map((proj, i) => {
-            const repo = findRepo(proj.key);
+            const repoData = getRepoData(proj.key);
+            const githubLink = repoData?.html_url || proj.githubUrl;
+
             return (
               <motion.div
                 key={i}
-                initial={{ opacity: 0, y: 50 }}
+                initial={{ opacity: 0, y: 25 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.8, delay: i * 0.1, ease: "easeOut" }}
                 viewport={{ once: true }}
-                className="group relative h-full"
+                transition={{ duration: 0.5, delay: i * 0.1 }}
+                className="group flex flex-col justify-between p-8 rounded-2xl bg-white dark:bg-slate-900/80 border border-slate-200/80 dark:border-slate-800/80 shadow-sm hover:shadow-xl hover:border-blue-500/40 hover:-translate-y-1 transition-all duration-300"
               >
-                {/* 3D Tilt Wrapper */}
-                <motion.div 
-                  whileHover={{ scale: 1.02, rotateX: 2, rotateY: 2 }}
-                  transition={{ type: "spring", stiffness: 400, damping: 25 }}
-                  className="h-full flex flex-col bg-white/5 dark:bg-white/[0.03] backdrop-blur-3xl border border-white/10 dark:border-white/[0.05] rounded-[2.5rem] overflow-hidden transition-all duration-500 hover:shadow-[0_20px_50px_rgba(59,130,246,0.1)] hover:border-blue-500/30"
-                >
-                  <div className="p-8 md:p-10 flex flex-col h-full relative overflow-hidden">
-                    
-                    {/* Background Glow */}
-                    <div className={`absolute -top-24 -right-24 w-48 h-48 bg-gradient-to-br ${proj.color} opacity-10 blur-[80px] group-hover:opacity-20 transition-opacity`} />
+                <div>
+                  {/* Card Header Top */}
+                  <div className="flex items-center justify-between gap-4 mb-4">
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 border border-blue-200/60 dark:border-blue-800/60">
+                      {proj.category}
+                    </span>
 
-                    <div className="flex justify-between items-start mb-8">
-                      <div className="flex flex-col gap-1">
-                        <span className="text-[10px] font-black uppercase tracking-widest text-blue-500 dark:text-blue-400">
-                          {proj.role}
-                        </span>
-                        <h3 className="text-3xl font-black text-slate-900 dark:text-white leading-tight">
-                          {proj.title}
-                        </h3>
-                      </div>
-                      {repo && <FaGithub className="text-2xl text-slate-400 dark:text-slate-600 group-hover:text-blue-500 transition-colors" />}
-                    </div>
-                    
-                    <p className="text-slate-600 dark:text-slate-400 text-base leading-relaxed mb-8 flex-grow">
-                      {proj.description}
-                    </p>
-
-                    {/* Tech Stack - Premium Treatment */}
-                    <div className="flex flex-wrap gap-2 mb-10">
-                      {proj.tech.map((t, idx) => (
-                        <span key={idx} className="text-[10px] font-bold px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/5 border border-slate-200 dark:border-white/10 text-slate-600 dark:text-slate-300">
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-
-                    {/* Action Area */}
-                    <div className="mt-auto pt-8 border-t border-slate-100 dark:border-white/5 flex items-center justify-between">
-                      {repo ? (
-                        <a
-                          href={repo.html_url}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="group/link flex items-center gap-3 text-sm font-bold text-slate-900 dark:text-white"
-                        >
-                          <span className="relative overflow-hidden h-5">
-                            <span className="block group-hover/link:-translate-y-full transition-transform duration-300">View Source</span>
-                            <span className="absolute top-full left-0 block group-hover/link:-translate-y-full transition-transform duration-300 text-blue-500">GitHub Repo</span>
-                          </span>
-                        </a>
-                      ) : (
-                        <span className="text-xs text-slate-400 italic font-medium tracking-tight">Enterprise Level</span>
-                      )}
-                      
-                      <motion.button 
-                        whileHover={{ scale: 1.1 }}
-                        whileTap={{ scale: 0.9 }}
-                        className="p-3 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 shadow-xl"
-                      >
-                        <FaExternalLinkAlt size={14} />
-                      </motion.button>
-                    </div>
+                    <span className="text-xs font-medium text-slate-500 dark:text-slate-400 bg-slate-100 dark:bg-slate-800 px-2.5 py-0.5 rounded">
+                      {proj.role}
+                    </span>
                   </div>
-                </motion.div>
+
+                  {/* Title & Subtitle */}
+                  <h3 className="text-2xl font-bold text-slate-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
+                    {proj.title}
+                  </h3>
+                  <div className="text-xs font-semibold text-slate-500 dark:text-slate-400 mt-1 mb-4">
+                    {proj.subtitle}
+                  </div>
+
+                  {/* Description */}
+                  <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed mb-6">
+                    {proj.description}
+                  </p>
+
+                  {/* Tech Pills */}
+                  <div className="flex flex-wrap gap-2 mb-8">
+                    {proj.tech.map((t, idx) => (
+                      <span
+                        key={idx}
+                        className="px-2.5 py-1 rounded-md text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/60 dark:border-slate-700/60"
+                      >
+                        {t}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                {/* Footer Actions */}
+                <div className="pt-5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                  <div className="text-xs font-semibold text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
+                    <span className="w-2 h-2 rounded-full bg-emerald-500 inline-block" />
+                    <span>{proj.status}</span>
+                  </div>
+
+                  <div className="flex items-center gap-3">
+                    <a
+                      href={githubLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 hover:bg-blue-600 hover:text-white dark:hover:bg-blue-600 dark:hover:text-white transition-all"
+                    >
+                      <FaGithub size={14} />
+                      <span>Code Repository</span>
+                    </a>
+                  </div>
+                </div>
               </motion.div>
             );
           })}
         </div>
-
-        {/* GitHub CTA */}
-        <motion.div 
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          className="mt-20 py-10 rounded-[2.5rem] bg-slate-900 text-center relative overflow-hidden group"
-        >
-          <div className="absolute inset-0 bg-blue-600/10 opacity-0 group-hover:opacity-100 transition-opacity" />
-          <p className="text-slate-400 mb-4 relative z-10">Want to see more logic implementations?</p>
-          <a
-            href="https://github.com/ItsVaishnav"
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-3 px-8 py-3 bg-white text-slate-900 rounded-full font-bold hover:scale-105 transition-transform relative z-10 shadow-xl"
-          >
-            <FaGithub size={20} />
-            Visit My GitHub
-          </a>
-        </motion.div>
       </div>
     </section>
   );
